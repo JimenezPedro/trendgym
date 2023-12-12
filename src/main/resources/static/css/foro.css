@@ -159,12 +159,12 @@ nav ul li a:hover {
 #errorMessage{
     color: red;
 }
-.contenedor-cursos {
+.contenedor-posts {
     display: flex;
     flex-direction: column;
 }
 
-.columna-curso {
+.columna-post {
     flex-basis: calc(50% - 40px);
     margin: 20px;
     box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
@@ -173,12 +173,12 @@ nav ul li a:hover {
     overflow: hidden;
 }
 
-.columna-curso a {
+.columna-post a {
     color: inherit;
     text-decoration: none;
 }
 
-.columna-curso a .eliminar-boton{
+.columna-post a .eliminar-boton{
     margin: 20px;
 
 }
@@ -198,7 +198,7 @@ nav ul li a:hover {
     background-color: #a20606;
 }
 
-.columna-curso img {
+.columna-post img {
     width: 100%;
     height: 200px;
 
@@ -207,13 +207,13 @@ nav ul li a:hover {
     border-top-right-radius: 8px;
 }
 
-.columna-curso h3 {
+.columna-post h3 {
     font-size: 20px;
     margin: 15px;
     color: #333333;
 }
 
-.columna-curso p {
+.columna-post p {
     font-size: 16px;
     color: #666666;
     margin: 0 15px 15px;
@@ -246,4 +246,38 @@ footer {
 .footer-bottom p {
     margin: 10px 0 0;
     font-size: 14px;
+}
+
+
+@media screen and (max-width: 768px) {
+    header {
+        flex-direction: column;
+        align-items: center;
+        padding: 10px;
+    }
+
+    header .logo img {
+        margin-right: 0;
+    }
+
+    nav ul{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+    }
+
+    nav ul li{
+        text-align: center;
+    }
+
+    .contenedor-posts{
+        display: flex;
+        flex-direction: column;
+    }
+
+    .columna-post{
+        display: flex;
+        flex-direction: column;
+    }
+
 }
