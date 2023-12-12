@@ -220,6 +220,14 @@ footer {
         justify-content: center;
     }
 
+    nav ul li{
+        text-align: center;
+    }
+
+    .about p{
+        padding: 5px;
+    }
+
     .expositor-productos {
         display: none;
     }

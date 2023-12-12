@@ -22,16 +22,9 @@ header .logo {
     align-items: center;
 }
 
-header .logo img {
-    width: 100px;
-    height: auto;
-    margin-right: 15px;
-    border-radius: 50%;
-    box-shadow: 0 0 10px #000;
-    background-color: #fff;
-}
 
-header .logo h1 {
+
+header h1 {
     margin: 0;
     font-size: 28px;
     font-weight: bold;
@@ -39,28 +32,6 @@ header .logo h1 {
     color: #fff;
 }
 
-.user-profile a img{
-    width: 60px;
-    height: auto;
-    margin-right: 10px;
-}
-
-.user-profile {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-}
-
-header .login-register a {
-    color: white;
-    text-decoration: none;
-    padding: 5px 10px;
-}
-
-header .login-register span {
-    color: white;
-    margin: 0 10px;
-}
 
 nav {
     background-color: #e3e3e3;
@@ -89,7 +60,9 @@ nav ul li a:hover {
     border-radius: 5px;
 }
 
-
+section{
+    padding: 10px;
+}
 
 
 footer {
@@ -120,33 +93,29 @@ footer {
 
 @media screen and (max-width: 768px) {
     header {
-        font-size: 1.5em;
-    }
-
-    nav {
-        display: block;
-    }
-
-    nav ul {
         text-align: center;
-    }
-
-    nav li {
-        display: block;
-        margin-bottom: 5px;
-    }
-
-    section{
         padding: 10px;
     }
 
-}
 
 
-@media screen and (max-width: 480px) {
-    header h1 {
-        font-size: 1.4em;
+    nav ul{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
     }
 
+    nav ul li{
+        text-align: center;
+    }
+
+    section{
+        padding: 15px;
+    }
 
 }
+
+
+
+
+
